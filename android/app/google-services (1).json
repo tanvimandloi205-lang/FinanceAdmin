@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "816033629991",
+    "project_id": "finance-admin-panel",
+    "storage_bucket": "finance-admin-panel.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:816033629991:android:5a6ffc10d4d0485df98b02",
+        "android_client_info": {
+          "package_name": "com.financeadmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPVA5_ye0FTu4Tf5Y701Ivs_Mg45tnnlU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
